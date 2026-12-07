@@ -1,0 +1,136 @@
+{
+  "looks": [
+    {
+      "id": "natural",
+      "name": "Natural",
+      "file": "natural.cube",
+      "description": "Gentle print film: soft contrast, warm highlights, calm greens.",
+      "film": {
+        "grain": 0.3,
+        "halation": 0.3,
+        "bloom": 0.2,
+        "vignette": 0.25
+      }
+    },
+    {
+      "id": "blockbuster",
+      "name": "Blockbuster",
+      "file": "blockbuster.cube",
+      "description": "Teal shadows, orange skin. Big-budget action grade.",
+      "film": {
+        "grain": 0.25,
+        "halation": 0.3,
+        "bloom": 0.25,
+        "vignette": 0.3
+      }
+    },
+    {
+      "id": "tungsten",
+      "name": "Tungsten",
+      "file": "tungsten.cube",
+      "description": "Night-time tungsten stock: cyan shadows, amber practicals, strong halation.",
+      "film": {
+        "grain": 0.45,
+        "halation": 0.7,
+        "bloom": 0.35,
+        "vignette": 0.3
+      }
+    },
+    {
+      "id": "print",
+      "name": "Print",
+      "file": "print.cube",
+      "description": "Classic theatrical release print: dense blacks, rich reds, warm light.",
+      "film": {
+        "grain": 0.3,
+        "halation": 0.35,
+        "bloom": 0.2,
+        "vignette": 0.35
+      }
+    },
+    {
+      "id": "bleach",
+      "name": "Bleach",
+      "file": "bleach.cube",
+      "description": "Bleach bypass: silver, gritty, low saturation, hard contrast.",
+      "film": {
+        "grain": 0.55,
+        "halation": 0.15,
+        "bloom": 0.1,
+        "vignette": 0.35
+      }
+    },
+    {
+      "id": "muted",
+      "name": "Muted",
+      "file": "muted.cube",
+      "description": "Low-contrast cinema negative: pastel colour, green-cyan shadows.",
+      "film": {
+        "grain": 0.3,
+        "halation": 0.25,
+        "bloom": 0.25,
+        "vignette": 0.2
+      }
+    },
+    {
+      "id": "golden",
+      "name": "Golden",
+      "file": "golden.cube",
+      "description": "Sun-baked western: amber light, teal skies, dusty shadows.",
+      "film": {
+        "grain": 0.35,
+        "halation": 0.4,
+        "bloom": 0.3,
+        "vignette": 0.35
+      }
+    },
+    {
+      "id": "noir",
+      "name": "Noir",
+      "file": "noir.cube",
+      "description": "High-contrast black & white with a red filter for dark skies.",
+      "film": {
+        "grain": 0.5,
+        "halation": 0.2,
+        "bloom": 0.2,
+        "vignette": 0.4
+      }
+    },
+    {
+      "id": "seventies",
+      "name": "Seventies",
+      "file": "seventies.cube",
+      "description": "Faded 70s print: warm cast, creamy highlights, milky blacks.",
+      "film": {
+        "grain": 0.45,
+        "halation": 0.35,
+        "bloom": 0.3,
+        "vignette": 0.4
+      }
+    },
+    {
+      "id": "neon",
+      "name": "Neon",
+      "file": "neon.cube",
+      "description": "Rain-soaked city nights: magenta and cyan, deep blue shadows.",
+      "film": {
+        "grain": 0.35,
+        "halation": 0.55,
+        "bloom": 0.45,
+        "vignette": 0.3
+      }
+    },
+    {
+      "id": "thriller",
+      "name": "Thriller",
+      "file": "thriller.cube",
+      "description": "Cold, sickly modern thriller: cyan shadows, yellow-green light.",
+      "film": {
+        "grain": 0.35,
+        "halation": 0.2,
+        "bloom": 0.15,
+        "vignette": 0.35
+      }
+    }
+  ]
+}
